@@ -6,4 +6,5 @@
     <fullyQualifiedTypeName name="com.aniket.util.SinglyLinkedList.Node"/>
     <fullyQualifiedTypeName name="java.lang.IndexOutOfBoundsException"/>
     <fullyQualifiedTypeName name="java.util.NoSuchElementException"/>
+    <fullyQualifiedTypeName name="com.aniket.util.TreeNode"/>
 </qualifiedTypeNameHistroy>
